@@ -1,0 +1,11 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Local tooling
+.vercel/
+node_modules/
+
+# Internal design-system reference (not part of the deployed site)
+DESIGN.md

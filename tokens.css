@@ -1,0 +1,64 @@
+/* ───────────────────────────────────────────────────────────
+   Plugger — Wise design tokens
+   Source of truth: design system YAML frontmatter (design.md).
+   Reference these vars by name. Never inline hex in components.
+   ─────────────────────────────────────────────────────────── */
+:root {
+  /* Brand & accent */
+  --primary: #9fe870;
+  --on-primary: #0e0f0c;
+  --primary-active: #cdffad;
+  --primary-neutral: #c5edab;
+  --primary-pale: #e2f6d5;
+
+  /* Ink / text */
+  --ink: #0e0f0c;
+  --ink-deep: #163300;
+  --body: #454745;
+  --mute: #868685;
+
+  /* Surface */
+  --canvas: #ffffff;
+  --canvas-soft: #e8ebe6;
+
+  /* Semantic */
+  --positive: #2ead4b;
+  --positive-deep: #054d28;
+  --warning: #ffd11a;
+  --warning-deep: #b86700;
+  --warning-content: #4a3b1c;
+  --negative: #d03238;
+  --negative-deep: #a72027;
+  --negative-darkest: #a7000d;
+  --negative-bg: #320707;
+
+  /* Tertiary illustration accents */
+  --accent-orange: #ffc091;
+  --accent-cyan: #38c8ff;
+
+  /* Type families — Wise Sans (proprietary) → Manrope/Inter substitutes */
+  --font-display: "Manrope", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Radius scale */
+  --r-none: 0px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 9999px;
+
+  /* Spacing scale (4px base) */
+  --s-xxs: 2px;
+  --s-xs: 4px;
+  --s-sm: 8px;
+  --s-md: 12px;
+  --s-lg: 16px;
+  --s-xl: 24px;
+  --s-2xl: 32px;
+  --s-3xl: 48px;
+
+  /* Layout */
+  --container: 1200px;
+  --band-pad-y: 96px;
+}

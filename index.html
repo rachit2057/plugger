@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add("js");</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plugger — the sponsorship back office for creators</title>
+  <meta name="description" content="Influencer software was built for brands. Plugger reads your sponsor emails, pulls out every payment, deadline and deliverable, and runs your whole sponsorship business from one dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Nav ─────────────────────────────────────────────── -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V8zM12 16v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        Plugger
+      </a>
+      <nav class="nav__links">
+        <a href="#how">How it works</a>
+        <a href="#dashboard">The dashboard</a>
+        <a href="#niche">For creators</a>
+        <a href="#loop">The footer loop</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn btn--ghost nav__login" href="#" style="font-size:14px;font-weight:600;padding:8px 4px;">Log in</a>
+        <a class="btn btn--primary" href="#cta" style="padding:10px 18px;">Connect your inbox</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Hero ────────────────────────────────────────────── -->
+  <section class="band--soft hero">
+    <div class="container hero__grid">
+      <div class="hero__copy reveal-group" data-stagger>
+        <p class="eyebrow eyebrow--green">Sponsorship back office</p>
+        <h1 class="display-mega">Fifteen deals.<br>Zero spreadsheets.</h1>
+        <p class="lead">Plugger reads your sponsor emails as they land — pulling out every payment, deadline and deliverable — and runs your whole sponsorship business from one dashboard.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#cta">Connect your inbox</a>
+          <a class="btn btn--tertiary" href="#dashboard">See a live deal</a>
+        </div>
+        <div class="hero__trust">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="body-sm">Forwards from any inbox. Reads Gmail in one click.</span>
+        </div>
+      </div>
+
+      <!-- Signature widget: email → extracted deal -->
+      <div class="extract reveal-fade" data-tilt aria-label="Example: a sponsor email turned into a structured deal">
+        <div class="extract__email">
+          <div class="extract__from">
+            <span class="avatar" aria-hidden="true">AG</span>
+            <div>
+              <div class="extract__subject">Sponsorship — June drop</div>
+              <div class="caption">partnerships@drinkag.co · 9:14 AM</div>
+            </div>
+          </div>
+          <p class="extract__snippet">Hi! We'd love to book a <mark>60-sec mid-roll on your next two videos</mark>. Budget is <mark>$4,500</mark>, we'd need it <mark>live by June 14</mark>, with <mark>30 days of paid usage</mark>. Contract attached.</p>
+        </div>
+
+        <div class="extract__pipe">
+          <span class="tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Plugger extracted
+          </span>
+        </div>
+
+        <div class="fields">
+          <div class="field"><span class="field__k">Brand</span><span class="field__v">AG1</span></div>
+          <div class="field"><span class="field__k">Fee</span><span class="field__v field__fee">$4,500</span></div>
+          <div class="field"><span class="field__k">Deliverable</span><span class="field__v">60s mid-roll × 2 videos</span></div>
+          <div class="field"><span class="field__k">Go live</span><span class="field__v">Jun 14, 2026</span></div>
+          <div class="field"><span class="field__k">Usage rights</span><span class="field__v">30 days, paid</span></div>
+          <div class="field"><span class="field__k">Status</span><span class="field__v"><span class="pill pill--negotiating">Negotiating</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Logo marquee ────────────────────────────────────── -->
+  <section class="band--white band--tight">
+    <div class="container">
+      <p class="logos__label caption reveal" style="margin-bottom:24px;">THE DEALS PLUGGER IS TRACKING THIS WEEK</p>
+    </div>
+    <div class="marquee" aria-label="Brands with active deals">
+      <div class="marquee__track">
+        <span>AG1</span><span>Notion</span><span>Squarespace</span><span>Shopify</span><span>NordVPN</span><span>Ramp</span><span>Magic Spoon</span>
+        <span aria-hidden="true">AG1</span><span aria-hidden="true">Notion</span><span aria-hidden="true">Squarespace</span><span aria-hidden="true">Shopify</span><span aria-hidden="true">NordVPN</span><span aria-hidden="true">Ramp</span><span aria-hidden="true">Magic Spoon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Problem ─────────────────────────────────────────── -->
+  <section class="band band--white" id="problem">
+    <div class="container">
+      <div class="sec-head sec-head--wide reveal">
+        <p class="eyebrow">The tools serve the buyer</p>
+        <h2 class="display-xl">Influencer software got built for the people writing the checks.</h2>
+      </div>
+      <div class="cards2 reveal-group" data-stagger style="margin-top:48px;">
+        <div class="fcard fcard--sage">
+          <div class="fcard__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2.5" stroke="#0e0f0c" stroke-width="2"/><path d="M3 9h18M8 14h3" stroke="#0e0f0c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>What brands got</h3>
+          <p>CreatorIQ and Grin hand companies CRM dashboards, approval flows, and payment rails to discover creators and track campaigns at scale. Polished software for the side that pays.</p>
+        </div>
+        <div class="fcard fcard--dark">
+          <div class="fcard__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5h16M4 12h16M4 19h10" stroke="#9fe870" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>What creators got</h3>
+          <p>Email threads and memory. Active sponsorships across videos, podcasts and newsletters get tracked by hand — a search through the inbox, a note in the margin, a deadline you hope you remembered.</p>
+        </div>
+      </div>
+      <p class="body-lg reveal" style="margin-top:48px;max-width:60ch;">The seller is running a real business — fifteen deals, six figures, contracts and usage windows — on the same tools they use to RSVP to dinner. Plugger is the back office for that business.</p>
+    </div>
+  </section>
+
+  <!-- ── Niche: loyal readers > loud metrics ─────────────── -->
+  <section class="band band--soft" id="niche">
+    <div class="container">
+      <div class="sec-head reveal" style="max-width:560px;">
+        <p class="eyebrow eyebrow--green">For the loyal-audience web</p>
+        <h2 class="display-xl">Built for creators whose readers actually show up.</h2>
+      </div>
+      <p class="body-lg reveal" style="margin-top:var(--s-xl);max-width:58ch;">Plugger is made for the niche where a loyal audience closes deals that vanity metrics never could — newsletters, podcasts, and the long-form web. When the relationship <em>is</em> the product, the sponsorship admin shouldn't eat the week.</p>
+      <div class="cards2 reveal-group" data-stagger style="margin-top:48px;">
+        <div class="fcard fcard--green">
+          <h3>Newsletters &amp; podcasts</h3>
+          <p>Recurring reads, host-baked ads, and renewal windows that live or die on a date in an email. Plugger keeps the cadence, the rate card, and the renewal in one place.</p>
+        </div>
+        <div class="fcard fcard--sage">
+          <h3>Long-form video</h3>
+          <p>Integrations, dedicateds and usage rights spread across a quarter. Plugger tracks what's promised, what's shipped, and what's still owed to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ────────────────────────────────────── -->
+  <section class="band band--white" id="how">
+    <div class="container">
+      <div class="sec-head sec-head--wide reveal">
+        <p class="eyebrow">How it works</p>
+        <h2 class="display-xl">Your inbox does the data entry. You don't.</h2>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step__num">01</div>
+          <div>
+            <h3 class="step__title">Plugger reads the email</h3>
+            <p class="step__body body-lg">Connect Gmail or forward any thread. Plugger parses the message the moment it arrives and pulls the terms out of the prose — no form to fill, no copy-paste.</p>
+            <div class="step__aside">
+              <span class="chip">Payment amount</span>
+              <span class="chip">Deliverable &amp; format</span>
+              <span class="chip">Go-live date</span>
+              <span class="chip">Usage rights</span>
+              <span class="chip">Contract dates</span>
+            </div>
+          </div>
+        </article>
+        <article class="step reveal">
+          <div class="step__num">02</div>
+          <div>
+            <h3 class="step__title">Every deal gets a home</h3>
+            <p class="step__body body-lg">Each active sponsorship lands on the dashboard as a structured card: fee, deadline, deliverables, status. The whole thread is attached, so the context travels with the deal instead of getting buried.</p>
+          </div>
+        </article>
+        <article class="step reveal">
+          <div class="step__num">03</div>
+          <div>
+            <h3 class="step__title">Nothing slips</h3>
+            <p class="step__body body-lg">Plugger nudges you before a deliverable is due and before an invoice ages past terms. Deals move themselves down the pipeline — Negotiating, Booked, Live, Delivered, Invoiced, Paid — so you always know what's owed and by whom.</p>
+            <div class="step__aside">
+              <span class="chip">Deliverable reminders</span>
+              <span class="chip">Invoice aging alerts</span>
+              <span class="chip">Auto status updates</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Dashboard mockup ────────────────────────────────── -->
+  <section class="band band--soft" id="dashboard">
+    <div class="container">
+      <div class="sec-head sec-head--wide reveal">
+        <p class="eyebrow eyebrow--green">The back office</p>
+        <h2 class="display-xl">Your whole sponsorship business, on one screen.</h2>
+        <p class="lead">Fifteen deals in flight. Every fee, every deadline, every status — totaled and current, the way the brands' tools have always looked for them.</p>
+      </div>
+
+      <div class="dash reveal-fade">
+        <div class="dash__bar">
+          <span class="dash__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="dash__title">Plugger — Active deals</span>
+          <span class="pill pill--live">15 in flight</span>
+        </div>
+
+        <div class="stats reveal-group" data-stagger>
+          <div class="stat">
+            <div class="stat__k">Booked this quarter</div>
+            <div class="stat__v" data-count="63200" data-prefix="$">$63,200</div>
+            <div class="stat__delta">▲ $12,400 vs last Q</div>
+          </div>
+          <div class="stat">
+            <div class="stat__k">Outstanding invoices</div>
+            <div class="stat__v" data-count="18500" data-prefix="$">$18,500</div>
+            <div class="stat__delta stat__delta--warn">2 past terms</div>
+          </div>
+          <div class="stat">
+            <div class="stat__k">Deliverables due this week</div>
+            <div class="stat__v" data-count="4">4</div>
+            <div class="stat__delta">2 drafts ready</div>
+          </div>
+          <div class="stat">
+            <div class="stat__k">Active deals</div>
+            <div class="stat__v" data-count="15">15</div>
+            <div class="stat__delta">+3 this month</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Brand</th>
+                <th>Format</th>
+                <th class="col-num">Fee</th>
+                <th>Due</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody class="reveal-group" data-stagger>
+              <tr>
+                <td><span class="td-brand"><span class="badge">AG</span><b>AG1</b></span></td>
+                <td class="td-muted">60s mid-roll × 2</td>
+                <td class="col-num td-fee">$4,500</td>
+                <td class="td-muted">Jun 14</td>
+                <td><span class="pill pill--negotiating">Negotiating</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">No</span><b>Notion</b></span></td>
+                <td class="td-muted">Podcast host read</td>
+                <td class="col-num td-fee">$2,800</td>
+                <td class="td-muted">Jun 9</td>
+                <td><span class="pill pill--live">Live</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">Sh</span><b>Shopify</b></span></td>
+                <td class="td-muted">Video integration</td>
+                <td class="col-num td-fee">$6,000</td>
+                <td class="td-muted">Jul 1</td>
+                <td><span class="pill pill--booked">Booked</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">Sq</span><b>Squarespace</b></span></td>
+                <td class="td-muted">Newsletter primary</td>
+                <td class="col-num td-fee">$1,900</td>
+                <td class="td-muted">May 28</td>
+                <td><span class="pill pill--invoiced">Invoiced</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">NV</span><b>NordVPN</b></span></td>
+                <td class="td-muted">Podcast read × 3</td>
+                <td class="col-num td-fee">$5,400</td>
+                <td class="td-muted">Jun 20</td>
+                <td><span class="pill pill--live">Live</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">MS</span><b>Magic Spoon</b></span></td>
+                <td class="td-muted">Newsletter primary</td>
+                <td class="col-num td-fee">$3,200</td>
+                <td class="td-muted">Jun 3</td>
+                <td><span class="pill pill--delivered">Delivered</span></td>
+              </tr>
+              <tr>
+                <td><span class="td-brand"><span class="badge">Ra</span><b>Ramp</b></span></td>
+                <td class="td-muted">Newsletter sponsor</td>
+                <td class="col-num td-fee">$2,500</td>
+                <td class="td-muted">Jun 6</td>
+                <td><span class="pill pill--paid">Paid</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-foot">Showing 7 of 15 active deals · sorted by next action</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── The footer growth loop ──────────────────────────── -->
+  <section class="band band--white" id="loop">
+    <div class="container loop__grid">
+      <div class="reveal-group" data-stagger>
+        <p class="eyebrow">The growth loop</p>
+        <h2 class="display-xl">The invoice is the ad.</h2>
+        <p class="body-lg" style="margin-top:var(--s-lg);max-width:48ch;">Plugger generates the deal page and invoice creators send to brands. Each one carries a quiet line at the bottom — <em>Sent with Plugger.</em></p>
+        <p class="body-lg" style="margin-top:var(--s-lg);max-width:48ch;">The people opening those documents are brand marketers who book creators for a living. Your output becomes the channel that books your next customer. The back office turned itself into the acquisition channel.</p>
+        <span class="loop-annot">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h14m0 0l-6-6m6 6l-6 6" stroke="#163300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Customer output → acquisition channel
+        </span>
+      </div>
+
+      <div class="invoice reveal-fade" data-tilt aria-label="Example invoice with a Plugger footer">
+        <div class="invoice__head">
+          <div>
+            <div class="invoice__no">Invoice #0042</div>
+            <div class="invoice__meta">To: AG1 · Partnerships<br>Due Jun 28, 2026 · Net 14</div>
+          </div>
+          <div class="invoice__amount">
+            <div class="k">Amount due</div>
+            <div class="v">$4,500</div>
+          </div>
+        </div>
+        <div class="invoice__lines">
+          <div class="invoice__line"><span>60s mid-roll — Video 1</span><span>$2,250</span></div>
+          <div class="invoice__line"><span>60s mid-roll — Video 2</span><span>$2,250</span></div>
+          <div class="invoice__line"><span>Usage rights — 30 days paid</span><span>Included</span></div>
+        </div>
+        <div class="invoice__footer">
+          <span class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V8zM12 16v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Sent with Plugger
+          </span>
+          <span class="caption" style="margin-left:auto;">Create your own deal page →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── New app I tried / closing thought band ──────────── -->
+  <section class="band band--soft band--tight">
+    <div class="container center reveal" style="max-width:46ch;">
+      <p class="eyebrow eyebrow--green">A new app worth trying</p>
+      <p class="display-sm" style="color:var(--ink);">"The tools served the buyer for a decade. Plugger is the first one that quietly works for the seller."</p>
+    </div>
+  </section>
+
+  <!-- ── Final CTA (dark) ────────────────────────────────── -->
+  <section class="band band--ink cta-final" id="cta">
+    <div class="container reveal-group" data-stagger>
+      <p class="eyebrow eyebrow--onink">Built for the seller</p>
+      <h2 class="display-xxl green">Influencer software serves the buyer. Plugger serves you.</h2>
+      <p class="lead">Connect your inbox and watch fifteen scattered email threads become one calm, current dashboard — in about two minutes.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#">Connect your inbox</a>
+        <a class="btn btn--onink" href="#dashboard">Tour the dashboard</a>
+      </div>
+      <span class="divider-note">No card. Reads your sponsor mail, never your private threads.</span>
+    </div>
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top reveal">
+        <div class="footer__brand">
+          <a class="brand" href="#">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V8zM12 16v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Plugger
+          </a>
+          <p>The sponsorship back office for creators in business with brands.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="#how">How it works</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#loop">Deal pages</a>
+          <a href="#">Reminders</a>
+        </div>
+        <div class="footer__col">
+          <h4>Niches</h4>
+          <a href="#niche">Newsletters</a>
+          <a href="#niche">Podcasts</a>
+          <a href="#niche">Long-form video</a>
+          <a href="#niche">The loyal web</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Manifesto</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Inbox access</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="caption">© 2026 Plugger, Inc. — for the seller, not the buyer.</span>
+        <span class="footer__made">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V8zM12 16v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          This page was made with Plugger
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
